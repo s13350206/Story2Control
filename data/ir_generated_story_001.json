@@ -1,0 +1,98 @@
+{
+  "story_id": "story_001",
+  "characters": {
+    "boy": {
+      "character_id": "boy",
+      "appearance": "young boy",
+      "costume": "gray shirt"
+    }
+  },
+  "props": {
+    "coat": {
+      "prop_id": "coat",
+      "description": "a coat",
+      "holder": "boy"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "street",
+      "action": "Establish environment showing balcony and boy",
+      "state_before": {
+        "boy_appearance": "young boy",
+        "boy_costume": "gray shirt",
+        "coat_holder": "boy"
+      },
+      "state_after": {
+        "boy_appearance": "young boy",
+        "boy_costume": "gray shirt",
+        "coat_holder": "boy"
+      },
+      "visual_checks": [
+        {
+          "check_type": "identity",
+          "target": "boy",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        }
+      ]
+    },
+    {
+      "shot_id": 2,
+      "location": "balcony",
+      "action": "Boy walks to balcony holding coat",
+      "state_before": {
+        "boy_appearance": "young boy",
+        "boy_costume": "gray shirt",
+        "coat_holder": "boy"
+      },
+      "state_after": {
+        "boy_appearance": "young boy",
+        "boy_costume": "gray shirt",
+        "coat_holder": "balcony"
+      },
+      "visual_checks": [
+        {
+          "check_type": "identity",
+          "target": "boy",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        },
+        {
+          "check_type": "prop_location",
+          "target": "coat",
+          "expected": "balcony",
+          "verify_by": "visual",
+          "question": null
+        }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "location": "balcony",
+      "action": "Close-up of coat hanging to dry",
+      "state_before": {
+        "boy_appearance": "young boy",
+        "boy_costume": "gray shirt",
+        "coat_holder": "balcony"
+      },
+      "state_after": {
+        "boy_appearance": "young boy",
+        "boy_costume": "gray shirt",
+        "coat_holder": "balcony"
+      },
+      "visual_checks": [
+        {
+          "check_type": "identity",
+          "target": "boy",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        }
+      ]
+    }
+  ]
+}

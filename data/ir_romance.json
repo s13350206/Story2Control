@@ -1,0 +1,33 @@
+{
+  "story_id": "Drama_003",
+  "characters": {
+    "M": { "character_id": "M", "appearance": "young man", "costume": "denim jacket" },
+    "W": { "character_id": "W", "appearance": "young woman", "costume": "yellow dress" }
+  },
+  "props": {
+    "bouquet": { "prop_id": "bouquet", "description": "bouquet of white roses", "holder": "shop" }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "flower shop",
+      "action": "M buys the bouquet and holds it",
+      "state_before": { "bouquet_owner": "shop", "M_costume": "denim jacket" },
+      "state_after":  { "bouquet_owner": "M",    "M_costume": "denim jacket" }
+    },
+    {
+      "shot_id": 2,
+      "location": "street outside cafe",
+      "action": "M walks toward W holding the bouquet",
+      "state_before": { "bouquet_owner": "M",    "M_costume": "black coat" },
+      "state_after":  { "bouquet_owner": "M",    "M_costume": "black coat" }
+    },
+    {
+      "shot_id": 3,
+      "location": "street outside cafe",
+      "action": "M hands the bouquet to W",
+      "state_before": { "bouquet_owner": "M",    "M_costume": "black coat" },
+      "state_after":  { "bouquet_owner": "W",    "M_costume": "black coat" }
+    }
+  ]
+}

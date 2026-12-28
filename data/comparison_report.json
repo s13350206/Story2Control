@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "n_stories": 3,
+    "b0_schema_valid_rate": 0.0,
+    "b0_continuity_pass_rate": 0.0,
+    "b0_shot_count_ok_rate": 1.0,
+    "b0_costume_hit_rate": 1.0,
+    "b0_prop_hit_rate": 1.0,
+    "b1_schema_valid_rate": 1.0,
+    "b1_continuity_pass_rate": 1.0,
+    "b1_shot_count_ok_rate": 1.0,
+    "b1_style_hit_rate": 1.0,
+    "b1_camera_hit_rate": 1.0,
+    "b1_costume_hit_rate": 1.0,
+    "b1_prop_hit_rate": 1.0
+  },
+  "results": [
+    {
+      "story": "umbrella",
+      "b0_ok": true,
+      "b0_shots": 3,
+      "b0_schema_valid": false,
+      "b0_continuity_pass": false,
+      "b0_shot_count_ok": true,
+      "b0_style_hit": true,
+      "b0_camera_hit": true,
+      "b0_costume_hit": true,
+      "b0_prop_hit": true,
+      "b1_ok": true,
+      "b1_shots": 3,
+      "b1_schema_valid": true,
+      "b1_continuity_violations": 0,
+      "b1_continuity_pass": true,
+      "b1_shot_count_ok": true,
+      "b1_style_hit": true,
+      "b1_camera_hit": true,
+      "b1_costume_hit": true,
+      "b1_prop_hit": true,
+      "b0_prompts": [
+        {
+          "shot_id": 1,
+          "prompt": "A lone woman in a sleek black coat stands on a dimly lit rainy street at night, clutching a bright red umbrella she just found, neon reflections glimmer on the wet pavement, cinematic lighting."
+        },
+        {
+          "shot_id": 2,
+          "prompt": "The woman steps into a cozy coffee shop, rain streaming down the window behind her, the red umbrella dripping, warm interior glow illuminating wooden tables and a barista in the background."
+        },
+        {
+          "shot_id": 3,
+          "prompt": "Inside the cafe, the woman smiles as she hands the vivid red umbrella to her friend seated at a table with a steaming coffee cup, soft ambient light highlighting the umbrella's contrast against the muted décor."
+        }
+      ],
+      "b1_prompts": [
+        {
+          "shot_id": 1,
+          "prompt": "Wide cinematic storyboard shot. Location: rainy street outside the coffee shop. Physical action: woman in a black coat walks down the wet street, spots a red umbrella on the ground and bends down to pick it up.  KEY PROP: exactly one a red rain umbrella, closed and clearly visible, no duplicate props. Characters: a 30-year-old woman with long straight black hair, sharp brown eyes, fair skin, wearing black coat; a 28-year-old woman with bob-cut blonde hair, green eyes, light tan skin, wearing blue sweater. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        },
+        {
+          "shot_id": 2,
+          "prompt": "Wide cinematic storyboard shot. Location: inside coffee shop. Physical action: woman walks into the coffee shop, looks around, and approaches her friend sitting at a table.  KEY PROP: exactly one a red rain umbrella, closed and clearly visible, no duplicate props. Characters: a 30-year-old woman with long straight black hair, sharp brown eyes, fair skin, wearing black coat; a 28-year-old woman with bob-cut blonde hair, green eyes, light tan skin, wearing blue sweater. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        },
+        {
+          "shot_id": 3,
+          "prompt": "Wide cinematic storyboard shot. Location: coffee shop table. Physical action: woman hands the red umbrella to her friend, who takes it.  KEY PROP: exactly one a red rain umbrella, closed and clearly visible, no duplicate props. Characters: a 30-year-old woman with long straight black hair, sharp brown eyes, fair skin, wearing black coat; a 28-year-old woman with bob-cut blonde hair, green eyes, light tan skin, wearing blue sweater. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        }
+      ]
+    },
+    {
+      "story": "suspense",
+      "b0_ok": true,
+      "b0_shots": 3,
+      "b0_schema_valid": false,
+      "b0_continuity_pass": false,
+      "b0_shot_count_ok": true,
+      "b0_style_hit": true,
+      "b0_camera_hit": true,
+      "b0_costume_hit": true,
+      "b0_prop_hit": true,
+      "b1_ok": true,
+      "b1_shots": 3,
+      "b1_schema_valid": true,
+      "b1_continuity_violations": 0,
+      "b1_continuity_pass": true,
+      "b1_shot_count_ok": true,
+      "b1_style_hit": true,
+      "b1_camera_hit": true,
+      "b1_costume_hit": true,
+      "b1_prop_hit": true,
+      "b0_prompts": [
+        {
+          "shot_id": 1,
+          "prompt": "A dimly lit crime scene interior, a wooden table cluttered with scattered papers and forensic markers, a lone detective in a trench coat stands beside the table, the atmosphere tense and atmospheric, cinematic lighting emphasizing shadows and dust particles in the air."
+        },
+        {
+          "shot_id": 2,
+          "prompt": "Close-up of a single leather glove lying on the table, the glove stained with fresh crimson blood, droplets glistening, the texture of the leather and the wet blood detailed, shallow depth of field focusing on the glove."
+        },
+        {
+          "shot_id": 3,
+          "prompt": "The detective carefully lifts the bloodied glove with tweezers, placing it into a clear evidence bag, the bag being sealed with a tamper‑evident tag, background showing forensic tools and a subtle hint of police tape, high‑resolution, realistic style."
+        }
+      ],
+      "b1_prompts": [
+        {
+          "shot_id": 1,
+          "prompt": "Wide cinematic storyboard shot. Location: crime scene - dimly lit abandoned apartment, wooden table in center. Physical action: wide shot shows the dimly lit room with a wooden table covered in scattered papers.  KEY PROP: exactly one bloodied leather glove found on the table, sealed evidence bag for collecting items, closed and clearly visible, no duplicate props. Characters: a 35-year-old man with short cropped brown hair, sharp hazel eyes, light stubble, fair skin, wearing dark trench coat and fedora. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        },
+        {
+          "shot_id": 2,
+          "prompt": "Wide cinematic storyboard shot. Location: crime scene - near the table. Physical action: detective bends down and picks up the bloodied glove from the table.  KEY PROP: exactly one bloodied leather glove found on the table, sealed evidence bag for collecting items, closed and clearly visible, no duplicate props. Characters: a 35-year-old man with short cropped brown hair, sharp hazel eyes, light stubble, fair skin, wearing dark trench coat and fedora. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        },
+        {
+          "shot_id": 3,
+          "prompt": "Wide cinematic storyboard shot. Location: crime scene - close up on detective's hands. Physical action: detective places the glove into the evidence bag and seals it.  KEY PROP: exactly one bloodied leather glove found on the table, sealed evidence bag for collecting items, closed and clearly visible, no duplicate props. Characters: a 35-year-old man with short cropped brown hair, sharp hazel eyes, light stubble, fair skin, wearing dark trench coat and fedora. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        }
+      ]
+    },
+    {
+      "story": "singing",
+      "b0_ok": true,
+      "b0_shots": 3,
+      "b0_schema_valid": false,
+      "b0_continuity_pass": false,
+      "b0_shot_count_ok": true,
+      "b0_style_hit": true,
+      "b0_camera_hit": true,
+      "b0_costume_hit": true,
+      "b0_prop_hit": true,
+      "b1_ok": true,
+      "b1_shots": 3,
+      "b1_schema_valid": true,
+      "b1_continuity_violations": 0,
+      "b1_continuity_pass": true,
+      "b1_shot_count_ok": true,
+      "b1_style_hit": true,
+      "b1_camera_hit": true,
+      "b1_costume_hit": true,
+      "b1_prop_hit": true,
+      "b0_prompts": [
+        {
+          "shot_id": 1,
+          "prompt": "A young girl wearing a flowing white dress stands center stage under soft spotlights, microphone in hand, singing with heartfelt expression, the theater curtains slightly drawn in the background, cinematic lighting, high detail"
+        },
+        {
+          "shot_id": 2,
+          "prompt": "Close-up of the girl's face as she sings, white dress shimmering, eyes closed, lips forming lyrics, subtle stage lights creating a gentle glow on her hair, shallow depth of field, emotive atmosphere"
+        },
+        {
+          "shot_id": 3,
+          "prompt": "The girl gracefully bows at the end of her performance, white dress elegantly draped, audience silhouettes visible in the darkened theater, warm spotlight highlighting her, capturing the moment of gratitude"
+        }
+      ],
+      "b1_prompts": [
+        {
+          "shot_id": 1,
+          "prompt": "Wide cinematic storyboard shot. Location: stage. Physical action: wide shot establishing the stage with the audience and the little girl standing center.  KEY PROP: exactly one handheld microphone, closed and clearly visible, no duplicate props. Characters: an 8-year-old girl with long straight brown hair, bright hazel eyes, fair skin, wearing white dress. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        },
+        {
+          "shot_id": 2,
+          "prompt": "Wide cinematic storyboard shot. Location: stage. Physical action: medium shot of the little girl singing into the microphone.  KEY PROP: exactly one handheld microphone, closed and clearly visible, no duplicate props. Characters: an 8-year-old girl with long straight brown hair, bright hazel eyes, fair skin, wearing white dress. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        },
+        {
+          "shot_id": 3,
+          "prompt": "Wide cinematic storyboard shot. Location: stage. Physical action: close-up of the little girl finishing the song and bowing to the audience.  KEY PROP: exactly one handheld microphone, closed and clearly visible, no duplicate props. Characters: an 8-year-old girl with long straight brown hair, bright hazel eyes, fair skin, wearing white dress. Style: Cinematic still, photorealistic, dramatic lighting, 35mm film, highly detailed, natural skin texture, shallow depth of field. Candid storyboard frame, side profile or three-quarter view, characters interacting with each other, looking at each other or at the prop, facing away from the viewer, natural dynamic pose, consistent character design."
+        }
+      ]
+    }
+  ]
+}

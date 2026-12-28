@@ -1,0 +1,14 @@
+=== Story: Drama_001 ===
+
+--- Shot 1 ---
+Action (CN): A picks up a red umbrella
+Prompt (EN): Cinematic shot. Location: rainy street. Action: A picks up a red umbrella. Characters: A wearing black coat, B wearing grey hoodie. High quality, highly detailed, 8k resolution, photorealistic, dramatic lighting.
+
+--- Shot 2 ---
+Action (CN): A enters the cafe
+Prompt (EN): Cinematic shot. Location: cafe entrance. Action: A enters the cafe. Characters: A wearing black coat, B wearing grey hoodie. High quality, highly detailed, 8k resolution, photorealistic, dramatic lighting.
+
+--- Shot 3 ---
+Action (CN): A gives the umbrella to B
+Prompt (EN): Cinematic shot. Location: inside cafe. Action: A gives the umbrella to B. Characters: A wearing black coat, B wearing grey hoodie. High quality, highly detailed, 8k resolution, photorealistic, dramatic lighting.
+

@@ -1,0 +1,27 @@
+import json
+import sys
+
+from src.schema import DramaIR
+from src.continuity import check_continuity
+
+
+def main(path: str) -> None:
+    with open(path, encoding="utf-8") as f:
+        raw = json.load(f)
+
+    ir = DramaIR.model_validate(raw)  # schema 不符會在這裡拋異常
+
+    violations = check_continuity(ir)
+
+    print(f"檢查文件：{path}")
+    if violations:
+        print("發現連續性問題：")
+        for v in violations:
+            print(" -", v)
+    else:
+        print("連續性檢查通過")
+
+
+if __name__ == "__main__":
+    target = sys.argv[1] if len(sys.argv) > 1 else "data/ir_umbrella_bad.json"
+    main(target)

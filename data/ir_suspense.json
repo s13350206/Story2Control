@@ -1,0 +1,34 @@
+{
+  "story_id": "Drama_002",
+  "characters": {
+    "D": { "character_id": "D", "appearance": "middle-aged detective", "costume": "brown trench coat" },
+    "S": { "character_id": "S", "appearance": "young suspect", "costume": "white shirt" }
+  },
+  "props": {
+    "glove": { "prop_id": "glove", "description": "bloodstained leather glove", "holder": "scene" },
+    "bag":   { "prop_id": "bag",   "description": "transparent evidence bag",   "holder": "D" }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "crime scene desk",
+      "action": "D notices a bloodstained glove on the desk",
+      "state_before": { "glove_holder": "scene", "detective_mood": "calm" },
+      "state_after":  { "glove_holder": "scene", "detective_mood": "alert" }
+    },
+    {
+      "shot_id": 2,
+      "location": "crime scene desk",
+      "action": "D picks up the glove and examines it closely",
+      "state_before": { "glove_holder": "scene", "detective_mood": "alert" },
+      "state_after":  { "glove_holder": "D",     "detective_mood": "suspicious" }
+    },
+    {
+      "shot_id": 3,
+      "location": "crime scene desk",
+      "action": "D puts the glove into the evidence bag",
+      "state_before": { "glove_holder": "D",     "detective_mood": "suspicious" },
+      "state_after":  { "glove_holder": "bag",   "detective_mood": "satisfied" }
+    }
+  ]
+}

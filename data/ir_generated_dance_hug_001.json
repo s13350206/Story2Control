@@ -1,0 +1,80 @@
+{
+  "story_id": "dance_hug_001",
+  "characters": {
+    "wanglujie": {
+      "character_id": "wanglujie",
+      "appearance": "young male, athletic",
+      "costume": "red jacket"
+    },
+    "mu_zhicheng": {
+      "character_id": "mu_zhicheng",
+      "appearance": "young male, graceful",
+      "costume": "blue shirt"
+    }
+  },
+  "props": {},
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "stage",
+      "action": "dance",
+      "state_before": {
+        "wanglujie_position": "stage_left",
+        "mu_zhicheng_position": "stage_right",
+        "relationship": "none"
+      },
+      "state_after": {
+        "wanglujie_position": "stage_center",
+        "mu_zhicheng_position": "stage_center",
+        "relationship": "dancing"
+      },
+      "visual_checks": [
+        {
+          "check_type": "identity",
+          "target": "wanglujie",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        },
+        {
+          "check_type": "identity",
+          "target": "mu_zhicheng",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        }
+      ]
+    },
+    {
+      "shot_id": 2,
+      "location": "stage",
+      "action": "hug",
+      "state_before": {
+        "wanglujie_position": "stage_center",
+        "mu_zhicheng_position": "stage_center",
+        "relationship": "dancing"
+      },
+      "state_after": {
+        "wanglujie_position": "stage_center",
+        "mu_zhicheng_position": "stage_center",
+        "relationship": "hugging"
+      },
+      "visual_checks": [
+        {
+          "check_type": "identity",
+          "target": "wanglujie",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        },
+        {
+          "check_type": "identity",
+          "target": "mu_zhicheng",
+          "expected": "present",
+          "verify_by": "visual",
+          "question": null
+        }
+      ]
+    }
+  ]
+}

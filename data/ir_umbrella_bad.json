@@ -1,0 +1,45 @@
+{
+  "story_id": "Drama_001",
+  "characters": {
+    "A": {
+      "character_id": "A",
+      "appearance": "young woman",
+      "costume": "black coat"
+    },
+    "B": {
+      "character_id": "B",
+      "appearance": "young man",
+      "costume": "grey hoodie"
+    }
+  },
+  "props": {
+    "umbrella": {
+      "prop_id": "umbrella",
+      "description": "red umbrella",
+      "holder": "A"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "rainy street",
+      "action": "A picks up a red umbrella",
+      "state_before": {},
+      "state_after": { "umbrella_owner": "A" }
+    },
+    {
+      "shot_id": 2,
+      "location": "cafe entrance",
+      "action": "A enters the cafe",
+      "state_before": {},
+      "state_after": { "umbrella_owner": "A" }
+    },
+    {
+      "shot_id": 3,
+      "location": "inside cafe",
+      "action": "A gives the umbrella to B",
+      "state_before": { "umbrella_owner": "A" },
+      "state_after": { "umbrella_owner": "B" }
+    }
+  ]
+}
